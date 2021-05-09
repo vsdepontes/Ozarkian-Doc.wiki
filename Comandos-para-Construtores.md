@@ -3,7 +3,7 @@
 
 ## Mundos de construção
 * `construcoes` -> Número `1` (padrão)
-* `askellad_beta` -> Número `2`
+* `askeladd_beta` -> Número `2`
 * `casas` -> Número `3`
 ## Comandos em mundos de construção
 `/bcmd gm <Número_Do_Modo_De_Jogo>` -> Altera o modo de jogo do construtor. `0`: Sobrevivência; `1`: Criativo  
