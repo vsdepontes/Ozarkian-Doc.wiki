@@ -13,4 +13,7 @@ O client pirata TLauncher apresenta bugs com as skins dos NPCs presentes em noss
 A última versão do Shignima Launcher pode ser baixada aqui: https://mc-pc.net/ssfile-1568
 ## IP
 **ozarkian.xyz**
+## Contato
+O contato com membros da staff deve ser feito preferencialmente pelo [servidor do Discord](https://discord.com/invite/AGGNtZb).  
+Caso não consiga clicar no texto acima, o link é <https://discord.com/invite/AGGNtZb>
 
