@@ -1,2 +1,2 @@
-IP: ozarkian.xyz
+IP: ozarkian.xyz  
 Código do Discord: AGGNtZb
