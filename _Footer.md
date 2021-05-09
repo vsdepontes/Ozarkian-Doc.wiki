@@ -1,2 +1,2 @@
 IP: ozarkian.xyz  
-Código do Discord: AGGNtZb
+[Servidor do Discord](https://discord.com/invite/AGGNtZb)
