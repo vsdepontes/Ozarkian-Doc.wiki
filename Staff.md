@@ -21,4 +21,4 @@ São responsáveis por orientar os jogadores em suas dúvidas, explicando mecân
 **Construtores**:  
 São responsáveis pela maioria das construções que verá pelo servidor. Possuem acesso a alguns mundos específicos para a construção, onde, somente lá, podem ativar o criativo e utilizar o World Edit. Os inventários criativo e sobrevivência são separados. Ao saírem dos mundos de construção, perdem seus itens do criativo. 
 ## Hierarquia de responsabilidades
-
+![](https://github.com/vsdepontes/Ozarkian-Doc/blob/master/imagens/staff_hierarquia.png)
