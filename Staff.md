@@ -22,3 +22,5 @@ São responsáveis por orientar os jogadores em suas dúvidas, explicando mecân
 São responsáveis pela maioria das construções que verá pelo servidor. Possuem acesso a alguns mundos específicos para a construção, onde, somente lá, podem ativar o criativo e utilizar o World Edit. Os inventários criativo e sobrevivência são separados. Ao saírem dos mundos de construção, perdem seus itens do criativo. 
 ## Hierarquia de responsabilidades
 ![](https://github.com/vsdepontes/Ozarkian-Doc/blob/master/imagens/staff_hierarquia.png)
+## Quer fazer parte da staff?
+Vagas para a staff serão anunciadas no nosso Discord. Os cargos iniciais são para ajudante ou construtor. Para ser construtor, deve mostrar experiência em construções e, para ajudante, deve mostrar conhecimento dos comandos e mecânicas do servidor.
