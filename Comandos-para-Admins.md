@@ -1,0 +1,2 @@
+## Comando de investigação
+* `/investigar <Nome_Do_Jogador>` -> Permite espectar o jogador em questão para fins de investigação de atividade suspeita. Para sair do modo de investigação, utilizar o comando novamente.
