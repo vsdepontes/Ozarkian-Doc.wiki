@@ -24,7 +24,8 @@ Aqui vão alguns comando úteis:
 
 ## Como criar seu clã
 Para a criação de clãs, utilizamos o plugin SimpleClans. Os comandos podem ser vistos em: https://simpleclans.gitbook.io/simpleclans/commands-and-permissions/commands  
-Aqui vão alguns comando úteis:  
+Aqui vão alguns comando úteis:
+* `/clan` -> Abre o menu de clã  
 * `/clan create` -> Cria um clã
 * `/clan disband` -> Deleta seu clã
 * `/clan home set` -> Marca a home do seu clã
