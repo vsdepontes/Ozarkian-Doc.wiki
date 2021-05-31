@@ -9,6 +9,11 @@
 **Construtores**  
 * kintsukuroiy  
 
+**Ajudantes**  
+* ThiCoop
+* LordGT
+* BORCHART3  
+
 ## Cargos da staff e suas responsabilidades
 **Diretores**:    
 Diretores possuem controle total sobre o servidor do Discord e servidor do Minecraft. Apenas eles podem utilizar o modo criativo em qualquer ocasião e banir permanentemente jogadores. São responsáveis por manter a ordem na staff, promover membros da staff e tomar decisões finais a respeito do servidor. Caso tenha algum problema com um membro da staff ou queira oferecer uma parceria, é a eles que deve se dirigir.    
